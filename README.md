@@ -17,6 +17,7 @@ I triage alerts and investigate malicious endpoint and network activity in Elast
 ![Sysmon](https://img.shields.io/badge/Sysmon%20%26%20Windows%20Event%20Logs-Endpoint%20Telemetry-0078D6?style=flat-square)
 ![Suricata](https://img.shields.io/badge/Suricata-IDS-EF3B2D?style=flat-square)
 ![Wireshark](https://img.shields.io/badge/Wireshark-PCAP%20Analysis-1679A7?style=flat-square)
+![Greenbone](https://img.shields.io/badge/Greenbone%20%2F%20OpenVAS-Vulnerability%20Scanning-66C430?style=flat-square)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-red?style=flat-square)
 ![EQL](https://img.shields.io/badge/EQL-Event%20Query%20Language-005571?style=flat-square)
 ![Sigma](https://img.shields.io/badge/Sigma-Detection%20Rules-008080?style=flat-square)
@@ -29,14 +30,16 @@ I triage alerts and investigate malicious endpoint and network activity in Elast
 
 **[Prism Box](https://github.com/cyberlandji/prism-box)** — Cloud-hosted Elastic SIEM + EDR lab. An 11-step Lumma Stealer chain emulated with Atomic Red Team and traced through endpoint and SIEM evidence.
 
+**[Vulnerability Scan Lab](https://github.com/cyberlandji/vuln-scan-lab)** — Greenbone vs Metasploitable 2 on an isolated network. Findings prioritised by CISA KEV, EPSS and exposure instead of CVSS alone, 5 fixes with before/after evidence, verified by rescan — including the scan's own blind spots.
+
 **[Operation PCAP Autopsy](https://github.com/cyberlandji/operation-pcap-autopsy)** — Four real malware infections (STRRAT, Lumma Stealer, GhostWeaver, NetSupport RAT) reconstructed from network captures and mapped to MITRE ATT&CK.
 
 **[The Forge](https://github.com/cyberlandji/the-forge)** — 38 Suricata rules replayed on every push against malicious and benign traffic. Pipeline built with AI assistance; rules and test cases are my own.
 [![CI](https://github.com/cyberlandji/the-forge/actions/workflows/suricata.yml/badge.svg)](https://github.com/cyberlandji/the-forge/actions/workflows/suricata.yml)
 
-**[Operation Iron Watch](https://github.com/cyberlandji/operation-iron-watch-03)** — SOC lab series: Snort IDS, Graylog log management, DMZ hardening with a full log pipeline.
-
 **[SigmaHQ PR #6110](https://github.com/SigmaHQ/sigma/pull/6110)** — Network-layer detection for NetSupport Manager RAT C2, derived from PCAP Autopsy. Under maintainer review.
+
+**[Operation Iron Watch](https://github.com/cyberlandji/operation-iron-watch-03)** — SOC lab series: Snort IDS, Graylog log management, DMZ hardening with a full log pipeline.
 
 ---
 

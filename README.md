@@ -17,6 +17,7 @@ I triage alerts and investigate malicious endpoint and network activity in Elast
 ![Sysmon](https://img.shields.io/badge/Sysmon%20%26%20Windows%20Event%20Logs-Endpoint%20Telemetry-0078D6?style=flat-square)
 ![Suricata](https://img.shields.io/badge/Suricata-IDS-EF3B2D?style=flat-square)
 ![Wireshark](https://img.shields.io/badge/Wireshark-PCAP%20Analysis-1679A7?style=flat-square)
+![Nmap](https://img.shields.io/badge/Nmap-Network%20Scanning-0E83CD?style=flat-square)
 ![Greenbone](https://img.shields.io/badge/Greenbone%20%2F%20OpenVAS-Vulnerability%20Scanning-66C430?style=flat-square)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-red?style=flat-square)
 ![EQL](https://img.shields.io/badge/EQL-Event%20Query%20Language-005571?style=flat-square)
